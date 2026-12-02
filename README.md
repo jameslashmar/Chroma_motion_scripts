@@ -37,6 +37,12 @@ Each area has its own page, because each one goes deep enough to deserve it.
 | **Bulk object scripts** | Instances and connect-and-delete, one at a time rather than all at once |
 | **Chroma Utilities plugin** | The C4D-side plugin — [own page](plugins/chroma_utilities/README.md) |
 
+### [Premiere Pro →](docs/premiere.md)
+
+| | |
+|---|---|
+| **Chroma Relinker** | Panel: finds every offline clip in the project and relinks them all from one search folder, including renumbered image sequences and re-exports in another format. A simpler version of Gulp's relinker |
+
 ### [Windows and Deadline →](docs/windows.md)
 
 | | |
@@ -64,6 +70,8 @@ Each area has its own page, because each one goes deep enough to deserve it.
 **Cinema 4D** — drop the `.py` files into the user scripts folder and run them from **Extensions → User Scripts**. Full steps: [Cinema 4D → Installing](docs/cinema-4d.md#installing-the-python-scripts).
 
 **kBar** — import [`aftereffects/kbar/Chroma Utilities.kbar`](aftereffects/kbar/) and all nine buttons arrive as one toolbar with the scripts inside it, so there is nothing to install first: [kBar → Installing](aftereffects/kbar/README.md#installing).
+
+**Premiere Pro** — on Windows, run `pwsh -NoProfile -File premiere/install-relinker.ps1` and restart Premiere; the panel is under **Window → Extensions → Chroma Relinker**. macOS steps: [Premiere Pro → Installing](docs/premiere.md#installing).
 
 **Plug-ins** — [`plugins/vr_color_gradients_3d/`](plugins/vr_color_gradients_3d/) holds both builds: `ChromaVRGradient3D.aex` for Windows and `ChromaVRGradient3D.plugin` (universal) for macOS. Copy the right one into After Effects' `Plug-ins/Effects/` and restart; it appears under **Effect → Immersive Video**.
 

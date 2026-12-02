@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chroma Relinker</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <button id="scanBtn" class="btn" title="Find every offline item in the open project">Scan project</button>
+    <button id="rootBtn" class="btn" disabled title="Pick the folder the files live in now">Choose search folder…</button>
+    <label class="depth" title="How many folder levels below the search folder to look">Depth
+      <input id="depth" type="number" min="1" max="30" value="12"></label>
+  </header>
+  <div id="summary" class="summary">Press Scan project to find offline media.</div>
+  <div id="rootLabel" class="dim small"></div>
+  <div id="list" class="list"></div>
+  <footer>
+    <label class="check"><input id="allBox" type="checkbox" checked> All</label>
+    <button id="relinkBtn" class="btn primary" disabled>Relink 0 items</button>
+  </footer>
+  <div id="log" class="log"></div>
+  <script src="js/match.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

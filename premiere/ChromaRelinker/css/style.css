@@ -1,0 +1,38 @@
+:root {
+  --bg: #232323; --panel: #2c2c2c; --line: #3a3a3a; --text: #d6d6d6; --dim: #8a8a8a;
+  --accent: #2d8ceb; --ok: #4caf7a; --warn: #e0a43a; --bad: #e0605a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--text); font: 12px/1.4 system-ui, "Segoe UI", sans-serif;
+  display: flex; flex-direction: column; padding: 8px; gap: 6px;
+}
+header, footer { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+footer { justify-content: space-between; }
+.btn {
+  background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 3px;
+  padding: 4px 10px; font: inherit; cursor: pointer;
+}
+.btn:hover:not(:disabled) { border-color: #555; }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.small { padding: 1px 6px; font-size: 11px; }
+.depth { margin-left: auto; color: var(--dim); }
+.depth input { width: 44px; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: 2px 4px; }
+.summary { font-weight: 600; }
+.dim { color: var(--dim); }
+.small { font-size: 11px; word-break: break-all; }
+.list { flex: 1; overflow: auto; border: 1px solid var(--line); border-radius: 3px; background: #1d1d1d; }
+.row { display: flex; gap: 6px; align-items: flex-start; padding: 5px 6px; border-bottom: 1px solid var(--line); }
+.row .info { flex: 1; min-width: 0; }
+.row .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .old { color: var(--dim); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .new { color: var(--ok); font-size: 11px; word-break: break-all; }
+.row .new.none { color: var(--bad); }
+.row .new.warn { color: var(--warn); }
+.row select { width: 100%; background: var(--panel); color: var(--text); border: 1px solid var(--warn); font-size: 11px; }
+.tag { font-size: 10px; color: var(--dim); border: 1px solid var(--line); border-radius: 2px; padding: 0 3px; margin-left: 4px; }
+.check { display: inline-flex; align-items: center; gap: 4px; }
+.log { max-height: 90px; overflow: auto; font-size: 11px; color: var(--dim); white-space: pre-wrap; }
+.log .err { color: var(--bad); } .log .ok { color: var(--ok); } .log .warn { color: var(--warn); }
